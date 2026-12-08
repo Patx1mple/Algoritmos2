@@ -1,0 +1,220 @@
+{
+  "name": "city_n15_seed215",
+  "battery_capacity": 140.0,
+  "nodes": [
+    {
+      "id": 0,
+      "x": 50.0,
+      "y": 50.0,
+      "kind": "hub",
+      "risk_factor": 0.5
+    },
+    {
+      "id": 1,
+      "x": 12.26,
+      "y": 17.51,
+      "kind": "recharge",
+      "risk_factor": 0.66
+    },
+    {
+      "id": 2,
+      "x": 83.72,
+      "y": 82.51,
+      "kind": "recharge",
+      "risk_factor": 0.62
+    },
+    {
+      "id": 3,
+      "x": 14.26,
+      "y": 86.05,
+      "kind": "recharge",
+      "risk_factor": 1.09
+    },
+    {
+      "id": 4,
+      "x": 85.57,
+      "y": 16.95,
+      "kind": "recharge",
+      "risk_factor": 0.75
+    },
+    {
+      "id": 5,
+      "x": 15.78,
+      "y": 76.52,
+      "kind": "delivery",
+      "risk_factor": 2.56
+    },
+    {
+      "id": 6,
+      "x": 44.01,
+      "y": 18.78,
+      "kind": "delivery",
+      "risk_factor": 1.6
+    },
+    {
+      "id": 7,
+      "x": 59.88,
+      "y": 41.92,
+      "kind": "delivery",
+      "risk_factor": 1.53
+    },
+    {
+      "id": 8,
+      "x": 62.55,
+      "y": 78.44,
+      "kind": "delivery",
+      "risk_factor": 1.7
+    },
+    {
+      "id": 9,
+      "x": 34.37,
+      "y": 10.28,
+      "kind": "delivery",
+      "risk_factor": 1.97
+    },
+    {
+      "id": 10,
+      "x": 18.96,
+      "y": 33.41,
+      "kind": "delivery",
+      "risk_factor": 0.62
+    },
+    {
+      "id": 11,
+      "x": 25.82,
+      "y": 73.24,
+      "kind": "delivery",
+      "risk_factor": 1.14
+    },
+    {
+      "id": 12,
+      "x": 87.91,
+      "y": 20.14,
+      "kind": "delivery",
+      "risk_factor": 1.92
+    },
+    {
+      "id": 13,
+      "x": 6.15,
+      "y": 67.09,
+      "kind": "delivery",
+      "risk_factor": 2.99
+    },
+    {
+      "id": 14,
+      "x": 56.09,
+      "y": 57.23,
+      "kind": "delivery",
+      "risk_factor": 1.77
+    },
+    {
+      "id": 15,
+      "x": 50.3,
+      "y": 52.7,
+      "kind": "delivery",
+      "risk_factor": 1.84
+    },
+    {
+      "id": 16,
+      "x": 76.5,
+      "y": 7.73,
+      "kind": "delivery",
+      "risk_factor": 2.42
+    },
+    {
+      "id": 17,
+      "x": 74.62,
+      "y": 49.66,
+      "kind": "delivery",
+      "risk_factor": 2.96
+    },
+    {
+      "id": 18,
+      "x": 93.5,
+      "y": 19.47,
+      "kind": "delivery",
+      "risk_factor": 0.9
+    },
+    {
+      "id": 19,
+      "x": 13.91,
+      "y": 37.95,
+      "kind": "delivery",
+      "risk_factor": 1.85
+    }
+  ],
+  "no_fly_zones": [
+    [
+      [
+        30.0,
+        28.0
+      ],
+      [
+        41.0,
+        28.0
+      ],
+      [
+        41.0,
+        39.0
+      ],
+      [
+        30.0,
+        39.0
+      ]
+    ],
+    [
+      [
+        59.0,
+        26.0
+      ],
+      [
+        71.0,
+        26.0
+      ],
+      [
+        68.0,
+        38.0
+      ],
+      [
+        57.0,
+        37.0
+      ]
+    ],
+    [
+      [
+        32.0,
+        61.0
+      ],
+      [
+        44.0,
+        62.0
+      ],
+      [
+        42.0,
+        74.0
+      ],
+      [
+        31.0,
+        72.0
+      ]
+    ],
+    [
+      [
+        60.0,
+        59.0
+      ],
+      [
+        72.0,
+        60.0
+      ],
+      [
+        70.0,
+        72.0
+      ],
+      [
+        59.0,
+        70.0
+      ]
+    ]
+  ]
+}
